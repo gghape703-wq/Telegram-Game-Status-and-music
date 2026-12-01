@@ -1,7 +1,7 @@
-# 🎮 Telegram Game & Music Status (Rich Presence)
+# 🎮 Telegram Game & Music Status (Rich Presence) v1.1
 
 ![Platform](https://shields.io)
-![Python](https://shields.io)
+![Version](https://shields.io)
 ![No Python Required](https://shields.io)
 
 [🇺🇸 English](#-english) | [🇷🇺 Русский](#-русский)
@@ -10,71 +10,49 @@
 
 ## 🇺🇸 English
 
-A lightweight background utility for Windows that automatically displays your active game (with a live session timer, just like Discord) or currently playing music from Spotify, YouTube, and other players directly in your Telegram profile **Bio**.
+A lightweight desktop utility for Windows with a modern Discord-style dark interface that automatically displays your active game (with a live session timer) or currently playing music from Spotify, YouTube, and other players directly in your Telegram profile **Bio**.
 
-### ✨ Features
+### ✨ What's New in v1.1
+* **Modern Dark GUI:** No need to edit JSON files manually — enter your API keys, default bio, and manage games directly inside the app window.
+* **Built-in Game Manager:** Easily add new `.exe` games or remove existing ones with two clicks.
+* **System Tray Support:** Minimize the app to the Windows system tray (near the clock) so it runs silently in the background without cluttering your taskbar.
 * **Game Detection + Timer:** Automatically detects running games and counts playtime (`▸ ʀᴏʙʟᴏx │ 00:15:30`).
 * **Music Status:** When no game is running, displays the active track from Spotify, browser, or Windows media players (`▸ 🎵 Artist — Track`).
-* **Auto-Restore Bio:** Restores your default profile bio as soon as you close the game or pause the music.
 * **Anti-Spam Protection:** Smart update intervals and built-in `FloodWaitError` handling to keep your account safe.
-* **No Python Needed:** Ready-to-use `.exe` build — just download and run.
 
 ### 🚀 Quick Start
 1. Go to the **[Releases](../../releases)** section on the right and download **`TelegramStatus.exe`**.
-2. Place `TelegramStatus.exe` in a separate folder and run it once — it will automatically generate a **`config.json`** file and close.
+2. Place `TelegramStatus.exe` in a separate folder (e.g., `C:\TelegramStatus`) and run it.
 3. Get your personal `api_id` and `api_hash` at [my.telegram.org](https://telegram.org) (*API development tools*).
-4. Open **`config.json`** with Notepad and fill in your credentials, default bio, and custom game list:
-   ```json
-   {
-       "api_id": 12345678,
-       "api_hash": "your_api_hash_here",
-       "default_bio": "Your default bio",
-       "games": {
-           "RobloxPlayerBeta.exe": "▸ ʀᴏʙʟᴏx",
-           "javaw.exe": "▸ ᴍɪɴᴇᴄʀᴀғᴛ",
-           "cs2.exe": "▸ ᴄs2"
-       }
-   }
-   ```
-5. Run **`TelegramStatus.exe`** again and log in with your phone number and Telegram confirmation code (only required on the first launch).
-6. Minimize the console window and enjoy!
+4. Enter your **`API ID`**, **`API HASH`**, and **default bio** directly in the program window, then click **▶ Запустить / Start**.
+5. On the first launch, enter your phone number and Telegram confirmation code in the pop-up dialog.
+6. Click **🔽 Свернуть в трей / Minimize to Tray** to hide the window to the system tray!
 
-> **Note:** Windows Defender may show a smartscreen warning because the `.exe` is compiled with PyInstaller without a paid digital certificate. You can also inspect the source code in this repository.
+> **Note:** Windows Defender may show a SmartScreen warning because the `.exe` is compiled with PyInstaller without a paid digital certificate. You can always inspect the full source code (`TelegramStatus.py`) in this repository.
 
 ---
 
 ## 🇷🇺 Русский
 
-Лёгкая фоновая программа для Windows, которая автоматически отображает в разделе **«О себе»** вашего профиля Telegram запущенную игру (со счётчиком времени, как в Discord) или играющую музыку из Spotify, YouTube и других плееров.
+Лёгкая программа для Windows с современным тёмным интерфейсом в стиле Discord, которая автоматически отображает в разделе **«О себе»** вашего профиля Telegram запущенную игру (со счётчиком времени) или играющую музыку из Spotify, YouTube и других плееров.
 
-### ✨ Возможности
+### ✨ Что нового в версии v1.1
+* **Удобный графический интерфейс (GUI):** больше не нужно вручную редактировать файлы настроек — все ключи и параметры вводятся прямо в окне программы.
+* **Встроенный менеджер игр:** добавляйте любые новые игры (`.exe`) и удаляйте ненужные в два клика.
+* **Работа в системном трее:** при нажатии на крестик или кнопку «Свернуть в трей» программа прячется возле часов Windows и продолжает тихо работать в фоне.
 * **Отслеживание игр + таймер:** автоматически определяет запущенную игру и считает время сессии (`▸ ʀᴏʙʟᴏx │ 00:15:30`).
 * **Трансляция музыки:** когда игры закрыты, показывает текущий трек из Spotify, браузера или плеера Windows (`▸ 🎵 Исполнитель — Трек`).
-* **Автовозврат статуса:** возвращает ваш обычный текст «О себе» после закрытия игры или постановки музыки на паузу.
 * **Защита от лимитов Telegram:** умные интервалы обновления и встроенная обработка `FloodWaitError` для безопасности аккаунта.
-* **Не требует установки Python:** готовый `.exe` файл — достаточно скачать и запустить.
 
 ### 🚀 Установка и запуск
 1. Перейдите в раздел **[Releases](../../releases)** справа и скачайте **`TelegramStatus.exe`**.
-2. Поместите `TelegramStatus.exe` в отдельную папку и запустите один раз — программа сама создаст файл настроек **`config.json`** и закроется.
+2. Поместите `TelegramStatus.exe` в отдельную папку (например, `C:\TelegramStatus`) и запустите программу.
 3. Получите свои ключи `api_id` и `api_hash` на сайте [my.telegram.org](https://telegram.org) (*API development tools*).
-4. Откройте **`config.json`** через Блокнот, впишите свои ключи, обычный статус и список игр:
-   ```json
-   {
-       "api_id": 12345678,
-       "api_hash": "ваш_api_hash_здесь",
-       "default_bio": "Ваш обычный статус",
-       "games": {
-           "RobloxPlayerBeta.exe": "▸ ʀᴏʙʟᴏx",
-           "javaw.exe": "▸ ᴍɪɴᴇᴄʀᴀғᴛ",
-           "cs2.exe": "▸ ᴄs2"
-       }
-   }
-   ```
-5. Запустите **`TelegramStatus.exe`** снова и войдите в аккаунт (введите номер телефона и код из Telegram — это нужно сделать только один раз).
-6. Сверните окно консоли и пользуйтесь!
+4. Впишите **`API ID`**, **`API HASH`** и **обычный статус** прямо в окне программы и нажмите **▶ Запустить**.
+5. При первом запуске введите номер телефона и код подтверждения из Telegram во всплывающем окне.
+6. Нажмите **🔽 Свернуть в трей**, чтобы убрать окно с панели задач — программа продолжит работать в фоне!
 
-> **Примечание:** Защитник Windows может предупредить о запуске неизвестного приложения, так как `.exe` собран через PyInstaller без платной цифровой подписи. При желании вы всегда можете проверить исходный код в этом репозитории.
+> **Примечание:** Защитник Windows может предупредить о запуске неизвестного приложения, так как `.exe` собран через PyInstaller без платной цифровой подписи. При желании вы всегда можете проверить полный исходный код (`TelegramStatus.py`) в этом репозитории.
 
 ### ⚠️ Security / Безопасность
 Never share your **`config.json`** or **`game_status_session.session`** files with anyone — they contain direct access to your Telegram account.  
